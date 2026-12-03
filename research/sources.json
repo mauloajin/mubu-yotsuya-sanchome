@@ -1,0 +1,45 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "ワイン＆ダイニングMUBU｜四谷三丁目 ダイニングバー",
+    "weeklyHours": {
+      "日曜日の営業時間": "00:00-03:00, 17:00-24:00",
+      "月曜日の営業時間": "18:00-24:00",
+      "火曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "水曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "木曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "金曜日の営業時間": "00:00-03:00, 18:00-24:00",
+      "土曜日の営業時間": "00:00-03:00, 18:00-24:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=11297590627204521490"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=11297590627204521490",
+    "https://mubu-muku.co.jp/index.html",
+    "https://tabelog.com/tokyo/A1309/A130903/13035996/"
+  ],
+  "photoSource": {
+    "folder": "17Xlb7Nuog4xnQoc1mlBIEibTdfQ-o_Gq",
+    "hero": {
+      "driveId": "1q6Via7g2ldwSmJQ4y1by6IE3ItArk6D9",
+      "title": "スクリーンショット 2026-09-02 12.59.59.png",
+      "width": 1290,
+      "height": 1152
+    },
+    "detail": {
+      "driveId": "1H1PAe-pddyfYsA4V_-9JSF_OtClbT3p4",
+      "title": "スクリーンショット 2026-09-02 12.59.27.png",
+      "width": 1304,
+      "height": 1286
+    }
+  },
+  "omissions": [
+    "公式HPの日祝18時〜2時/無休と、現行店舗管理食べログ17時〜24時/不定休が相違。Google確認で最終確定。",
+    "投稿の個別料理名は現行メニューで未確認のため掲載しない。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
